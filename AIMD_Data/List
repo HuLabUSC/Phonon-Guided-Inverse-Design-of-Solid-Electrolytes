@@ -1,1 +1,38 @@
 Na4SO
+
+[300K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 62.6 MB -> OSZICAR.xz 7.9 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 17.6 MB
+
+[500K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 63.9 MB -> OSZICAR.xz 8.2 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 18.1 MB
+
+[700K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 65.6 MB -> OSZICAR.xz 8.5 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 18.4 MB
+
+[800K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 67.5 MB -> OSZICAR.xz 8.8 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 18.2 MB
+
+[900K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 69.6 MB -> OSZICAR.xz 9.2 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 18.3 MB
+
+[1000K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 72.3 MB -> OSZICAR.xz 9.7 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 18.3 MB
+
+[1100K]
+    copied : INCAR POTCAR KPOINTS POSCAR CONTCAR
+    OSZICAR: 62.0 MB -> OSZICAR.xz 7.9 MB
+    XDATCAR: 350.6 MB, 99999 frames x 96 atoms, kept 20000 (1 of every 5) -> XDATCAR.xz 17.6 MB
+
+
