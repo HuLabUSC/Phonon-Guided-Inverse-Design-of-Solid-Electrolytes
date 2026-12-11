@@ -1,0 +1,31 @@
+SYSTEM=aimd
+NPAR=4
+ISTART=0
+LSCALAPACK=.F.
+ADDGRID=.T.
+NELM=100
+NELMIN=4
+ENCUT=520
+EDIFF=1E-6
+PREC=Normal
+ALGO=Normal
+LREAL=Auto
+ISYM=0
+ISMEAR=0
+SIGMA=0.05
+LWAVE=.F.
+LCHARG=.F.
+LELF=.F.
+LVTOT=.F.
+#
+#-----------ab initio Molecular Dynamics-----------#
+#
+IBRION=0
+ISIF=0
+NSW=99999      # Number of steps
+POTIM=1.5      # Timestep in fs
+TEBEG=800      # Start temp K
+TEEND=800      # End temp K
+SMASS=0.6      # -3 NVE; 0, NVT (Canonical ensemble); SMASS=0.6 gives output: estimated Nose-frequenzy (Omega)   =  0.31E+14 period in steps =134.94 mass=   0.212E-26a.u. with timestep 1.5fs; corresponding to 5 THz
+MDALGO=2
+#
